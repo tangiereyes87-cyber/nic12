@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="claro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NIC 12: Impuesto a las ganancias</title>
+<meta name="description" content="Una mirada a los fundamentos, aplicación, evidencia internacional y realidad ecuatoriana de la NIC 12.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23123262'/%3E%3Cpath d='M6 8 26 24H15Z' fill='%23d6a23a'/%3E%3Cpath d='M6 8 26 24' stroke='%237cc4ee' stroke-width='2.5'/%3E%3Cpath d='M6 8 15 24H26' stroke='white' stroke-width='2.5' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fuentes/fuentes.css">
+<link rel="stylesheet" href="css/estilos.css">
+<script>try { document.documentElement.dataset.tema = localStorage.getItem("nic12-tema") || "claro"; } catch (e) {}</script>
+</head>
+<body>
+<a class="saltar" href="#pagina" onclick="event.preventDefault();document.getElementById('pagina').focus()">Saltar al contenido</a>
+<div id="fondo" aria-hidden="true"></div>
+<header class="barra-sup">
+  <button id="abrir-indice" class="b-ico" aria-label="Abrir el índice"><svg class="ico" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button>
+  <a class="marca-sitio" href="#/inicio">NIC 12</a>
+  <span id="ubicacion"></span>
+  <nav id="menu" aria-label="Menú principal"></nav>
+  <div class="acciones">
+    <button id="abrir-busqueda" class="b-buscar" aria-label="Buscar en la investigación"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg><span>Buscar</span></button>
+    <button id="tema" class="b-ico"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17Z" fill="currentColor"/></svg></button>
+    <button id="abrir-fondos" class="b-ico" aria-label="Elegir el fondo de la página" title="Elegir el fondo"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8.5" cy="9.5" r="1.6"/><path d="M4 18l5-5 3.5 3 4-5 4 4.5"/></svg></button>
+    <a id="ir-gestion" class="b-ico" href="#/gestion" aria-label="Gestión del sitio" title="Gestión del sitio"><svg class="ico" viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></a>
+  </div>
+  <div class="via"><i id="progreso"></i></div>
+</header>
+<main id="pagina" tabindex="-1"><noscript>Activa JavaScript para ver la investigación.</noscript></main>
+<footer class="pie"><b>NIC 12: Impuesto a las ganancias</b><nav aria-label="Pie de página"><a href="#/inicio">Inicio</a><a href="#/indices">Tablas y figuras</a><a href="#/bibliografia">Bibliografía general</a><a href="#/practica">Zona de práctica</a><a href="#/legal">Aviso legal y privacidad</a></nav></footer>
+<button id="subir" aria-label="Volver arriba"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20V5M5 12l7-7 7 7"/></svg></button>
+<dialog id="cajon" aria-label="Índice general"><header><b>Índice general</b><button data-cerrar class="b-ico" aria-label="Cerrar"><svg class="ico" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></header><div id="cajon-indice"></div></dialog>
+<dialog id="buscador" aria-label="Buscar"><header><input id="q" type="search" placeholder="Buscar en la investigación" aria-label="Buscar en la investigación" autocomplete="off"><button data-cerrar class="b-ico" aria-label="Cerrar"><svg class="ico" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></header><div id="resultados"></div></dialog>
+<dialog id="fondos" aria-label="Elegir el fondo"><header><b>Fondo de la página</b><button data-cerrar class="b-ico" aria-label="Cerrar"><svg class="ico" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></header><div class="fondos-lista"></div><footer><label class="boton suave">Usar una imagen mía<input type="file" accept="image/*" hidden></label><p role="status">El cambio se ve al instante y se guarda solo en este navegador.</p></footer></dialog>
+<div id="cita-pop" role="dialog" aria-label="Referencia" hidden></div>
+<div id="tip" role="tooltip" hidden></div>
+<script src="datos/config.js"></script>
+<script src="datos/contenido.js"></script>
+<script src="datos/referencias.js"></script>
+<script src="datos/visuales.js"></script>
+<script src="datos/legal.js"></script>
+<script src="datos/practica.js"></script>
+<script src="js/citas.js"></script>
+<script src="js/graficos.js"></script>
+<script src="js/componentes.js"></script>
+<script src="js/gestion.js"></script>
+<script src="js/practica.js"></script>
+<script src="js/lectura.js"></script>
+<script src="js/presentar.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
